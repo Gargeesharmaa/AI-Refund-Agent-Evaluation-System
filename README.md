@@ -16,7 +16,6 @@ The combined evaluation is defined in [`evaluations/eval_all.py`](evaluations/ev
 | Step efficiency | Whether the agent completes the task without unnecessary steps | 0.80 |
 | Plan quality | Whether the agent's plan is suitable for the task | 0.80 |
 | Plan adherence | Whether the agent follows its plan | 0.80 |
-| Argument correctness | Whether the agent supplies correct tool arguments | Not configured in `eval_all.py` |
 | Tool correctness | Whether the agent selects the expected tools and inputs | 0.90 |
 | Answer correctness | Whether the actual answer has the same logical conclusion as the expected answer | 0.80 |
 
